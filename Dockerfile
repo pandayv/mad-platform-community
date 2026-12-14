@@ -11,7 +11,7 @@
 # resolves the digest and ignores it. To move to a newer base, resolve
 # the new digest deliberately and update all four Dockerfiles together
 # -- they must stay on the same base.
-FROM python:3.13-slim@sha256:9d2e5553305c7c7b0097999bb17187c69b921ccd6bc9d40e4bb5ebe652c00285
+FROM python:3.13-slim@sha256:168d3a5d10f2152f8e8d77b6843ac82c22a846cfefeef7afdf9aa630404e82a7
 
 WORKDIR /app
 
